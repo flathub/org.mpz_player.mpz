@@ -29,5 +29,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/olegantonyan/mpz.git
-        tag: '2.1.9'
-        commit: 2d2f2ea294b91d1c0fcef306b2c3390084299ec7
+        tag: '2.1.10'
+        commit: 1a4f6eb2f3913321715730a32afe3e9825956fee
